@@ -10296,5 +10296,17 @@
     "priority": true,
     "hash": "676a5afb7f6e3f65ba1642ab5ae79e88",
     "first_seen": "2026-11-28T23:22:50.399006+00:00"
+  },
+  "70bb11492955c3d9a48c635440c0462e": {
+    "source": "Holly Springs Update",
+    "title": "North Carolina\u2019s 41-cent gas tax returns December 1st",
+    "summary": "The temporary suspension ends November 30th, putting upward pressure on gasoline and diesel prices. Relief for certain agricultural operators continues through December",
+    "url": "https://www.hollyspringsupdate.com/p/north-carolinas-41-cent-gas-tax-returns",
+    "published": "Mon, 30 Nov 2026 18:02:07 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "70bb11492955c3d9a48c635440c0462e",
+    "first_seen": "2026-12-01T01:00:17.201700+00:00"
   }
 }
