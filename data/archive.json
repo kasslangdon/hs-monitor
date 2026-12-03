@@ -10320,5 +10320,29 @@
     "priority_reason": "",
     "hash": "608457ecd3b4bc2f100a7fa879674811",
     "first_seen": "2026-12-02T01:11:09.722382+00:00"
+  },
+  "427bb22e36ce95cb51f813880de4114d": {
+    "source": "Google News",
+    "title": "Holly Springs: Decision on lawsuit expected by mid-August - Cherokee Tribune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWmRjbmpFdzNBUVNyVXk5YTRzLWpXOUhZNTRTRWZfMVhGWUlCX0RCemMtSktwLXAxLXdGLXZxVVNKb05KZ3hZQnZUQTJsUjg4NHFFbnRQZkNiRFpHcXB1d3pzMDljTk1NdDN4cTd0c1dvRUU0VV85SERHVWVoVzhRMlFUOFpBMGVQcE1EMWF2N01MV0FlcXcwMnhDRGJOY0lNcmUwM0pEWjdQLWQ4cnZPTXZ5YzhSTDZiQj",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWmRjbmpFdzNBUVNyVXk5YTRzLWpXOUhZNTRTRWZfMVhGWUlCX0RCemMtSktwLXAxLXdGLXZxVVNKb05KZ3hZQnZUQTJsUjg4NHFFbnRQZkNiRFpHcXB1d3pzMDljTk1NdDN4cTd0c1dvRUU0VV85SERHVWVoVzhRMlFUOFpBMGVQcE1EMWF2N01MV0FlcXcwMnhDRGJOY0lNcmUwM0pEWjdQLWQ4cnZPTXZ5YzhSTDZiQjFqYWJNUkF1bGs0Z0hlMHRfeUg4WmFyMGNLTG5TVVBkVGpSUDI4ZnZDQzhFdw?oc=5",
+    "published": "Fri, 31 Jul 2026 07:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "427bb22e36ce95cb51f813880de4114d",
+    "first_seen": "2026-12-03T06:13:30.803402+00:00"
+  },
+  "53c45dcd59f6a5d8333b0a6b43d5442e": {
+    "source": "Google News",
+    "title": "Holly Springs (NC) Town Council to Preview 138-home Wade Nash Road Rezoning During Council Meeting Tonight (12/1) - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1RSWNwLVE1eC1uLVZxMkZ0clEtUGVKNXlScDFNeks4RDlPZU5QWmhJOU5NVkFaQkZjdjZwRDNrYTlWTk9xVUI0aUhidDJROXlfZElsTVdVT21CRlJiaGg3bUhTRWNfNXNVMHB4WGhpUlo5Y0Z6aU5Ud3RiNkczdw?oc=5\" target=\"_blank\">Holly Springs (NC) Town Council to Preview 138-home Wade ",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RSWNwLVE1eC1uLVZxMkZ0clEtUGVKNXlScDFNeks4RDlPZU5QWmhJOU5NVkFaQkZjdjZwRDNrYTlWTk9xVUI0aUhidDJROXlfZElsTVdVT21CRlJiaGg3bUhTRWNfNXNVMHB4WGhpUlo5Y0Z6aU5Ud3RiNkczdw?oc=5",
+    "published": "Tue, 01 Dec 2026 19:01:15 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "53c45dcd59f6a5d8333b0a6b43d5442e",
+    "first_seen": "2026-12-03T06:13:30.803402+00:00"
   }
 }
