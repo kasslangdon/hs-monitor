@@ -10392,5 +10392,28 @@
     "priority_reason": "",
     "hash": "80a9ac8351cf58ccb2358a826854bb14",
     "first_seen": "2026-12-04T07:32:54.621887+00:00"
+  },
+  "54d4736acef98d126243d3ca7c4800b7": {
+    "source": "Holly Springs Update",
+    "title": "Out and About This Weekend in Holly Springs (NC), Apex & Fuquay-Varina (12/4 through 12/6)",
+    "summary": "WinterFest, Light the Springs and Christmas parades in Apex and Fuquay-Varina lead a festive weekend, plus Cirque du Soleil at DPAC, Leanne Morgan, the Canes, and live music across South Wake.",
+    "url": "https://www.hollyspringsupdate.com/p/out-and-about-this-weekend-in-holly-e65",
+    "published": "Fri, 04 Dec 2026 14:31:35 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "54d4736acef98d126243d3ca7c4800b7",
+    "first_seen": "2026-12-04T20:19:59.508467+00:00"
+  },
+  "de51d9a913eb0ca6684a796ec586d11c": {
+    "source": "Court / Legal (Google)",
+    "title": "Holly Springs PD searching for alleged attempted murder suspect - Action News 5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUEyXzBBd2FvWkM0OXQwV3pGWjV4WXFHRWpaZlNCeHMyMXA0ZGRWRUlKQWRObzVDcWMyN252ZXpUZ1dLeDhRRUdwYmhWN0V3UEgzNndPVFNPbG45UlFCMm9IVzl6N2lnTG9vdXVJb2YtVHNwejFOZFo4dkZyc2VLaFZzRGZ3aW1UVWxUYnJNNTNGZG5Dd2laNXVCcFRiNUJo?oc=5\" target=\"_blank\">Holly Sprin",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUEyXzBBd2FvWkM0OXQwV3pGWjV4WXFHRWpaZlNCeHMyMXA0ZGRWRUlKQWRObzVDcWMyN252ZXpUZ1dLeDhRRUdwYmhWN0V3UEgzNndPVFNPbG45UlFCMm9IVzl6N2lnTG9vdXVJb2YtVHNwejFOZFo4dkZyc2VLaFZzRGZ3aW1UVWxUYnJNNTNGZG5Dd2laNXVCcFRiNUJo?oc=5",
+    "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+    "category": "Court Records",
+    "priority": true,
+    "hash": "de51d9a913eb0ca6684a796ec586d11c",
+    "first_seen": "2026-12-04T20:19:59.508467+00:00"
   }
 }
