@@ -10415,5 +10415,17 @@
     "priority": true,
     "hash": "de51d9a913eb0ca6684a796ec586d11c",
     "first_seen": "2026-12-04T20:19:59.508467+00:00"
+  },
+  "246c4b7ef9cd4af2c7dc72c7cdaafee6": {
+    "source": "CBS17",
+    "title": "Driver indicted in deadly Wake County crash involving cyclists as local officials examine safety of road",
+    "summary": "WAKE COUNTY, N.C. (WNCN) \u2014 Local officials want answers about a stretch of road in southwest Wake County where a deadly crash involving cyclists happened last month. The mayors of Holly Springs, Apex and Cary as well as other public officials wrote to the North Carolina Department of Transportation,",
+    "url": "https://www.cbs17.com/news/local-news/wake-county-news/driver-indicted-in-deadly-wake-county-crash-involving-cyclists-as-local-officials-examine-safety-of-road/",
+    "published": "Sat, 05 Dec 2026 01:01:34 +0000",
+    "category": "News",
+    "priority": true,
+    "priority_reason": "indicted",
+    "hash": "246c4b7ef9cd4af2c7dc72c7cdaafee6",
+    "first_seen": "2026-12-05T05:58:38.613820+00:00"
   }
 }
