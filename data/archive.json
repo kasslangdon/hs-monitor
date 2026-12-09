@@ -10450,5 +10450,29 @@
     "priority": true,
     "hash": "1a1a45215f81a3192260e39b796e2e16",
     "first_seen": "2026-12-06T15:15:16.035657+00:00"
+  },
+  "1016c72ffc7c45e2188b2628547dc5c5": {
+    "source": "Google News",
+    "title": "Holly Springs man charged with November shooting - Northeast Mississippi Daily Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV19CTWhiUGlkRjFMUVpJSlY1QWxsMnlmRnFLYzJIek03X2NLTk1rQ0RNM2tUS0J3YUtYdFd5cDd6ci1XX1NLZHRzcmNfVlFJSktDT0N1YnR0UWhLd0VZYTVLRHZYWXQtQm9BcG1MWEJReDJUM1I1djlwSnpaSTFlSTJPSnN1TDRpZFNnR2dlNmlXZ2xmVnppeWw2aUlxU3diZUxHbHo3REF5V3hncE5UME9YUzA5OThQeT",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV19CTWhiUGlkRjFMUVpJSlY1QWxsMnlmRnFLYzJIek03X2NLTk1rQ0RNM2tUS0J3YUtYdFd5cDd6ci1XX1NLZHRzcmNfVlFJSktDT0N1YnR0UWhLd0VZYTVLRHZYWXQtQm9BcG1MWEJReDJUM1I1djlwSnpaSTFlSTJPSnN1TDRpZFNnR2dlNmlXZ2xmVnppeWw2aUlxU3diZUxHbHo3REF5V3hncE5UME9YUzA5OThQeTQzSWlQWXJHSm55NGpqVFItWXhDX3JTQnZnOUVZQm5MamxiZXFUc09WQjc?oc=5",
+    "published": "Tue, 08 Dec 2026 23:30:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "1016c72ffc7c45e2188b2628547dc5c5",
+    "first_seen": "2026-12-09T03:14:29.939252+00:00"
+  },
+  "1dbccfa78099d9c59def99cbeb9e1ff3": {
+    "source": "Google News",
+    "title": "Holly Springs Police Department arrest suspect in connection with the shooting on November 29 - Substack",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQV1ZUcTFLTV9pSGM4RTlIeU1VMkNQdTZKbXdwWVRvM2RZaVpPY3FQZW96OWFHWjdsNl93M0Q4RkFmbHREUHFzV3VwbU1wQUQxZFg5bW5KWllNMnJmYUI4Qlc4MGhodGFtdGYwbHF5Nl9sSlBjTjd1Sk1IMlVTajBBbkVINXZ6dw?oc=5\" target=\"_blank\">Holly Springs Police Department arrest suspec",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV1ZUcTFLTV9pSGM4RTlIeU1VMkNQdTZKbXdwWVRvM2RZaVpPY3FQZW96OWFHWjdsNl93M0Q4RkFmbHREUHFzV3VwbU1wQUQxZFg5bW5KWllNMnJmYUI4Qlc4MGhodGFtdGYwbHF5Nl9sSlBjTjd1Sk1IMlVTajBBbkVINXZ6dw?oc=5",
+    "published": "Tue, 08 Dec 2026 23:13:14 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "1dbccfa78099d9c59def99cbeb9e1ff3",
+    "first_seen": "2026-12-09T03:14:29.939252+00:00"
   }
 }
