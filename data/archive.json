@@ -10474,5 +10474,17 @@
     "priority_reason": "",
     "hash": "1dbccfa78099d9c59def99cbeb9e1ff3",
     "first_seen": "2026-12-09T03:14:29.939252+00:00"
+  },
+  "8ea443ceb0a90314ecf9383d27a3b12e": {
+    "source": "Google News",
+    "title": "Holly Springs renews Axon contract for police department - Cherokee Tribune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdGlQVFd0MTBEcVR3ZkNZTFpuUDdrcTRscDR4blJ4ZFhzM0ZIbmpreUVnY2NWS25YODdIZ0N6R25idHZhbmJ3cjd3cmpCNk1oN2hhOUNyZkVwMldvc3NzbTJ1cFZyV2pWRkV6QnllVUhqWFJJU3VramdsT0R4R0pINzNCS2VwWHpXZTNUOTZ1c0pVM2cwVUU5MXFKMHBpd0c3MEFBWko4Uy16dDRTWVJ1a3JKa2NIajd5N3",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdGlQVFd0MTBEcVR3ZkNZTFpuUDdrcTRscDR4blJ4ZFhzM0ZIbmpreUVnY2NWS25YODdIZ0N6R25idHZhbmJ3cjd3cmpCNk1oN2hhOUNyZkVwMldvc3NzbTJ1cFZyV2pWRkV6QnllVUhqWFJJU3VramdsT0R4R0pINzNCS2VwWHpXZTNUOTZ1c0pVM2cwVUU5MXFKMHBpd0c3MEFBWko4Uy16dDRTWVJ1a3JKa2NIajd5N3VrTk5BS0hfNFNoenY4ekt2RGdLYW1hYzhNVHBhSGlGVTlKTUpVVGl2X2pFUQ?oc=5",
+    "published": "Wed, 09 Dec 2026 20:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "8ea443ceb0a90314ecf9383d27a3b12e",
+    "first_seen": "2026-12-10T12:55:47.010327+00:00"
   }
 }
