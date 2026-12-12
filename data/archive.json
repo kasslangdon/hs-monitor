@@ -10533,5 +10533,29 @@
     "priority": true,
     "hash": "6ce3ad65ed230ba58f618a7e7388f32a",
     "first_seen": "2026-12-12T05:05:14.706678+00:00"
+  },
+  "d4672b94a143a76cbcc1183640cd5432": {
+    "source": "Google News",
+    "title": "Man arrested for firing shots into Holly Springs home - WREG.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmptOVR1OGFQaVl0WHVSSEttQ29WYlNjOVFydmFGbTFkRW1ZWXNHZTNKMURwdUZHQ2hWTGZHQ2xpa3QtWTJNSDFialJCSk1CZl9hZkFhci03emg5SXVhOGxyZDBUMkNnM1B2aVZmc0taVkxwYnNIUnBObXVNVmh3OV91b0hOWUFMQlhOT2F0SdIBlAFBVV95cUxQREZwcEN1NV80bFBKay1ZdjhBbkpGWlF4blBvNkYyNk",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmptOVR1OGFQaVl0WHVSSEttQ29WYlNjOVFydmFGbTFkRW1ZWXNHZTNKMURwdUZHQ2hWTGZHQ2xpa3QtWTJNSDFialJCSk1CZl9hZkFhci03emg5SXVhOGxyZDBUMkNnM1B2aVZmc0taVkxwYnNIUnBObXVNVmh3OV91b0hOWUFMQlhOT2F0SdIBlAFBVV95cUxQREZwcEN1NV80bFBKay1ZdjhBbkpGWlF4blBvNkYyNkRLMlFEMGRDS1ZkdklPTGMxOV94Q0dGVW41YVRJcjFxdWcxVThIY09CWjdfcDhsa3pCVjNUSVVtRF9JMFo4eFNERXg1MWRtZzFTZlFxQXRKVDlOa054OVFKaTJYdkNrYmxhb0ZLUWh1WkVoUHBR?oc=5",
+    "published": "Sat, 12 Dec 2026 20:12:21 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "d4672b94a143a76cbcc1183640cd5432",
+    "first_seen": "2026-12-12T21:34:15.862356+00:00"
+  },
+  "2a22e566826ebb0a404c19a3b39159ae": {
+    "source": "Google News",
+    "title": "Holly Springs Man Charged With Shooting Into a Dwelling - Hoodline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNdi00NDFNbUdYTTFxaWZIYmdmV1ROOHNSOGUycXdzZENEbWx1NWpzdGRRUVEyUk1xLWtNZkZ0SS1IS05BYS1yTkd1NjR3TUNnZENqa3JtcF9wWE5iZ3pnWDROeTVPdV9CYm1xbFA5ZzlBVXlaQkUwYVF4X2NfejFuT2kyVklMeDlTME5obm9TTHhuRXRqcVVvV0MyQlE0M2Q5bnc?oc=5\" target=\"_blank\">Holly Sp",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdi00NDFNbUdYTTFxaWZIYmdmV1ROOHNSOGUycXdzZENEbWx1NWpzdGRRUVEyUk1xLWtNZkZ0SS1IS05BYS1yTkd1NjR3TUNnZENqa3JtcF9wWE5iZ3pnWDROeTVPdV9CYm1xbFA5ZzlBVXlaQkUwYVF4X2NfejFuT2kyVklMeDlTME5obm9TTHhuRXRqcVVvV0MyQlE0M2Q5bnc?oc=5",
+    "published": "Sat, 12 Dec 2026 21:20:06 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "2a22e566826ebb0a404c19a3b39159ae",
+    "first_seen": "2026-12-12T21:34:15.862356+00:00"
   }
 }
