@@ -10640,5 +10640,17 @@
     "priority_reason": "",
     "hash": "1671118cf98d6dc6c56154770faf9dd9",
     "first_seen": "2026-12-15T00:29:11.164988+00:00"
+  },
+  "509e9575ff5e27407c7aa81f9b10e3c5": {
+    "source": "Google News",
+    "title": "1 dead, 20 other Wake County bicyclists injured in vehicle crash near Holly Springs: Fire officials - CBS17.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVZ2WDhIRDJqenZXbV91MHp3WFJYWVB5VVM3Mm1IVnY5Y2M1Q1cxZGtmeEFKWGQ3TWFxaGpOVUcwNXl4Zkhtb0F6U1RUc3FmSDNUNEgwOTM4Z3Y5QUM2c093U2pBc25XankxdzZRNDk2aUZJRjV2TnpEeGMwZS1rMVFXRjR2X3YyWnJqTFdXSXkyMzdHZVNjU094am1XSW1PanAzWkZCVHEwSjVOLXFlb2ktTGw5VXVRbH",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVZ2WDhIRDJqenZXbV91MHp3WFJYWVB5VVM3Mm1IVnY5Y2M1Q1cxZGtmeEFKWGQ3TWFxaGpOVUcwNXl4Zkhtb0F6U1RUc3FmSDNUNEgwOTM4Z3Y5QUM2c093U2pBc25XankxdzZRNDk2aUZJRjV2TnpEeGMwZS1rMVFXRjR2X3YyWnJqTFdXSXkyMzdHZVNjU094am1XSW1PanAzWkZCVHEwSjVOLXFlb2ktTGw5VXVRbHk3enpOY3NwTzQyWHRvTk5n?oc=5",
+    "published": "Sat, 07 Nov 2026 08:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "509e9575ff5e27407c7aa81f9b10e3c5",
+    "first_seen": "2026-12-16T23:47:47.109448+00:00"
   }
 }
