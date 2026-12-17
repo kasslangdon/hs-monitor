@@ -10652,5 +10652,17 @@
     "priority_reason": "",
     "hash": "509e9575ff5e27407c7aa81f9b10e3c5",
     "first_seen": "2026-12-16T23:47:47.109448+00:00"
+  },
+  "f12c96933e026b4a8ee6190df4cfa538": {
+    "source": "Google News",
+    "title": "If You Vote by Mail in North Carolina, Read This Before September 4th - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WlJKanc0VElLZWFSQ3hlanptZThfTTJjMjUzb0JLdmFfVkFTQTItOGgtUURyX1ozYmpNNUZwRWo3anhReExQT3NQdnA0aGI1VGJfMVYxMlVtS3NFeFo3clVmWnRPcGVNMENpcUlHcnZiSkJZRFNWUm1sVDYySEk?oc=5\" target=\"_blank\">If You Vote by Mail in North Carolina, Read This Before ",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WlJKanc0VElLZWFSQ3hlanptZThfTTJjMjUzb0JLdmFfVkFTQTItOGgtUURyX1ozYmpNNUZwRWo3anhReExQT3NQdnA0aGI1VGJfMVYxMlVtS3NFeFo3clVmWnRPcGVNMENpcUlHcnZiSkJZRFNWUm1sVDYySEk?oc=5",
+    "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "f12c96933e026b4a8ee6190df4cfa538",
+    "first_seen": "2026-12-17T04:38:15.893636+00:00"
   }
 }
