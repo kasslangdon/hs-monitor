@@ -10688,5 +10688,17 @@
     "priority_reason": "",
     "hash": "8c452ab1d9718fa16e18105b5ba92aff",
     "first_seen": "2026-12-17T21:49:35.633341+00:00"
+  },
+  "8c1fdd5648b2a126ebac617eac728278": {
+    "source": "Google News",
+    "title": "Toll Brothers Announces Model Home Grand Opening at Longleaf Crest in Holly Springs, North Carolina - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVJxUHVhbE4zeGdOQTZvNFNPcjhXdHY2SGxCUk9idG41WFE0SGY2cTRod3BjRUdraWpBakNmVHhwRTAzY0tFT1VXal9jZEJMRVY4Y3dqa1lIU2g5V2pROGFOQ19nd0pvNGltR245di1sR0FXdHRwYXJobS1HVVU5ZkNjWjN1VU51Vk92NEJ5OFFNLXRRM1RrdmM5QzFaaGpPOHFLcDZKeGJURWRqUElrVWJQZm1ic3FIeH",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVJxUHVhbE4zeGdOQTZvNFNPcjhXdHY2SGxCUk9idG41WFE0SGY2cTRod3BjRUdraWpBakNmVHhwRTAzY0tFT1VXal9jZEJMRVY4Y3dqa1lIU2g5V2pROGFOQ19nd0pvNGltR245di1sR0FXdHRwYXJobS1HVVU5ZkNjWjN1VU51Vk92NEJ5OFFNLXRRM1RrdmM5QzFaaGpPOHFLcDZKeGJURWRqUElrVWJQZm1ic3FIeHNRZw?oc=5",
+    "published": "Tue, 16 Dec 2025 08:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "8c1fdd5648b2a126ebac617eac728278",
+    "first_seen": "2026-12-18T12:00:25.762465+00:00"
   }
 }
