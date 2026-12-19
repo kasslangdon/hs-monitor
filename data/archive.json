@@ -10808,5 +10808,17 @@
     "priority_reason": "",
     "hash": "dc35aa99cfbd9dea1dd0e5fb53432f59",
     "first_seen": "2026-12-19T11:31:16.483628+00:00"
+  },
+  "173024495f64a43e03ca5a806210d42f": {
+    "source": "Google News",
+    "title": "Out and About This Weekend in Holly Springs (NC), Apex & Fuquay-Varina (12/18 through 12/20) - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcFZaVVU1N2UzbmVnZWVUMFM4ZUQ1M191bnFtcHM3ZmZ2V0xLVjFMNFNQNWNjcTZNMmMtWE1QMlZpOG9rdmExS1BwNGIteEFDZHBlU2VTNm0zd2E1Q19sTWxuTkREUktCbGtyMzhZLTFLcmNzQlVaYmVkdEFRSVh5aTdRU1NBUk1HazdaUmU2cVNhS1VLTFVDLVhnb0w0UW02cVY3VHlhdmpUX0lCMFlQYlgyVmdraG1HVT",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcFZaVVU1N2UzbmVnZWVUMFM4ZUQ1M191bnFtcHM3ZmZ2V0xLVjFMNFNQNWNjcTZNMmMtWE1QMlZpOG9rdmExS1BwNGIteEFDZHBlU2VTNm0zd2E1Q19sTWxuTkREUktCbGtyMzhZLTFLcmNzQlVaYmVkdEFRSVh5aTdRU1NBUk1HazdaUmU2cVNhS1VLTFVDLVhnb0w0UW02cVY3VHlhdmpUX0lCMFlQYlgyVmdraG1HVTFHbzhjQWtkbjRnT1NMdVpOTWNfdFE2Z2VMMUkxZkltWTBNdWVJVS1QbnlXM1RsS2hRbw?oc=5",
+    "published": "Sat, 19 Dec 2026 07:30:20 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "173024495f64a43e03ca5a806210d42f",
+    "first_seen": "2026-12-19T20:55:08.437603+00:00"
   }
 }
