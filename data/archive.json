@@ -10820,5 +10820,17 @@
     "priority_reason": "",
     "hash": "173024495f64a43e03ca5a806210d42f",
     "first_seen": "2026-12-19T20:55:08.437603+00:00"
+  },
+  "7471dc183bc8f171fac438249f4e8580": {
+    "source": "Google News",
+    "title": "Passenger hurt when rideshare stops suddenly, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDJwU2RsTDdIOHA4dzB3N3VlUDd5UkxERW9QV3BWcng3anZpbDBZc2NXLWpFNVQybnlKNUtRSWYwbkpONUxqWGcwSG54UWlDS0VGLXFpVnZKMllSUFhIbUZWR1RqWFlHZEZsd3FGZjlGUzlSRW5od1UwRmt1RENGLVJMMG5BNHQtZjZMNnFYa1E4cGo5MDFPS2dkeUkyaVlJcmw0dVBiTmx0cE9RRlVwZUw1ZVp6UTRkUm",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDJwU2RsTDdIOHA4dzB3N3VlUDd5UkxERW9QV3BWcng3anZpbDBZc2NXLWpFNVQybnlKNUtRSWYwbkpONUxqWGcwSG54UWlDS0VGLXFpVnZKMllSUFhIbUZWR1RqWFlHZEZsd3FGZjlGUzlSRW5od1UwRmt1RENGLVJMMG5BNHQtZjZMNnFYa1E4cGo5MDFPS2dkeUkyaVlJcmw0dVBiTmx0cE9RRlVwZUw1ZVp6UTRkUmRV?oc=5",
+    "published": "Sat, 19 Dec 2026 07:00:46 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "7471dc183bc8f171fac438249f4e8580",
+    "first_seen": "2026-12-20T03:37:32.481043+00:00"
   }
 }
