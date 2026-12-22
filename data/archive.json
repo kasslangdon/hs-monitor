@@ -11228,5 +11228,17 @@
     "priority_reason": "",
     "hash": "8fc8b01201793331a5ce27a84b4c88db",
     "first_seen": "2026-12-22T13:30:39.907042+00:00"
+  },
+  "d40a9f5367e3a49d4833ec7015dc0882": {
+    "source": "Google News",
+    "title": "Apex (NC) PeakFest Returns May 2nd With New Location, 45th Anniversary Milestone - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE0tWmFMdGRITlF2QjFuVlVod1BwSzdLUTEzd2ZiVE53Zk1FX3ZEUjhwUkZyVmhZQnR1R3BDOFZGY0dxRExYQ0RIdUxxQ1J0b21CaHJxWG1OMDBpdWNrdGdYSkNqZnFibGMxRV9rZ2VYeWYxWmlHN3pSRA?oc=5\" target=\"_blank\">Apex (NC) PeakFest Returns May 2nd With New Location, 45th Annive",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tWmFMdGRITlF2QjFuVlVod1BwSzdLUTEzd2ZiVE53Zk1FX3ZEUjhwUkZyVmhZQnR1R3BDOFZGY0dxRExYQ0RIdUxxQ1J0b21CaHJxWG1OMDBpdWNrdGdYSkNqZnFibGMxRV9rZ2VYeWYxWmlHN3pSRA?oc=5",
+    "published": "Fri, 01 May 2026 07:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "d40a9f5367e3a49d4833ec7015dc0882",
+    "first_seen": "2026-12-22T22:46:53.803693+00:00"
   }
 }
