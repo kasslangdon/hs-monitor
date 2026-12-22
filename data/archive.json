@@ -11204,5 +11204,29 @@
     "priority_reason": "",
     "hash": "ca55e66dc28f74ad33b022fa5627e1ac",
     "first_seen": "2026-12-22T00:04:39.692145+00:00"
+  },
+  "b8d9f580b07daac1d4062e27f569a3d4": {
+    "source": "Google News",
+    "title": "Man killed in shooting at Holly Springs apartment complex - WTVA",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUFnZ0x2Y0VCUmw0eDltQ2wxbV9uN0N5ZE5YQXdoQjRScEFaX292d25ISU5YcHo5OVFkTlVzVW5Bd0NmeURPa2F6ODRhUDMyWlBaOF9YbXBqdFV2b2dZTlhaMWZSLXNodGpHaEotckQ3M2tOQzNlTnhOR2hHQWlCeVZKUnRyUnRqRjNBMHRpc3RnTVNp?oc=5\" target=\"_blank\">Man killed in shooting at H",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUFnZ0x2Y0VCUmw0eDltQ2wxbV9uN0N5ZE5YQXdoQjRScEFaX292d25ISU5YcHo5OVFkTlVzVW5Bd0NmeURPa2F6ODRhUDMyWlBaOF9YbXBqdFV2b2dZTlhaMWZSLXNodGpHaEotckQ3M2tOQzNlTnhOR2hHQWlCeVZKUnRyUnRqRjNBMHRpc3RnTVNp?oc=5",
+    "published": "Mon, 21 Dec 2026 23:51:23 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "b8d9f580b07daac1d4062e27f569a3d4",
+    "first_seen": "2026-12-22T13:30:39.907042+00:00"
+  },
+  "8fc8b01201793331a5ce27a84b4c88db": {
+    "source": "Town Council / Governance",
+    "title": "Holly Springs (NC) recognizes Citizens Academy graduates, community achievements and heritage observances during April meeting - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE0yN0FXd3RvRVNhQlZ4S2FnT2dRanM2VzJQUENLX3lEckZYQ1pqQ1hHcE5aZ2xpN2tHcmZCWld3R1RQVmhPT21BcDd3dEVGWjhOX0lfUUVPc2d4V2dpRHVfNmViNnpNNkltNFh1d2VkdmZmaWw2QWlnUjZKOExadw?oc=5\" target=\"_blank\">Holly Springs (NC) recognizes Citizens Academy graduates,",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yN0FXd3RvRVNhQlZ4S2FnT2dRanM2VzJQUENLX3lEckZYQ1pqQ1hHcE5aZ2xpN2tHcmZCWld3R1RQVmhPT21BcDd3dEVGWjhOX0lfUUVPc2d4V2dpRHVfNmViNnpNNkltNFh1d2VkdmZmaWw2QWlnUjZKOExadw?oc=5",
+    "published": "Sat, 25 Apr 2026 07:00:00 GMT",
+    "category": "Accountability",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "8fc8b01201793331a5ce27a84b4c88db",
+    "first_seen": "2026-12-22T13:30:39.907042+00:00"
   }
 }
