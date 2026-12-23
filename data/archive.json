@@ -11240,5 +11240,29 @@
     "priority_reason": "",
     "hash": "d40a9f5367e3a49d4833ec7015dc0882",
     "first_seen": "2026-12-22T22:46:53.803693+00:00"
+  },
+  "8ddad0fac8f55636f2aa0afdba9ef768": {
+    "source": "Google News",
+    "title": "Two-vehicle crash at GB and Old Smithfield Road, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkEwMXpRQWF5U1pNQVFHUzhXWXlGSzJNWGF1MHFDS0VGVVdfR2YyOS1nZXhETFhCMW85NlptNmZYbjhnNFVxeU5ESlYzajZ2M3Bva01US2ZVWVhacFdwLWkzZmNzQ2ZfN0ZveHVOaTV0VTRKN2FqQy05ZkE3NEFmY0xhSHU5RlI5Ny1YalNBR0tLRUl0Wk9KclhpRHlaYzdnSDkzVS1Ob3ZHZ01Tb3VWMGFtaHlreFBEbG",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkEwMXpRQWF5U1pNQVFHUzhXWXlGSzJNWGF1MHFDS0VGVVdfR2YyOS1nZXhETFhCMW85NlptNmZYbjhnNFVxeU5ESlYzajZ2M3Bva01US2ZVWVhacFdwLWkzZmNzQ2ZfN0ZveHVOaTV0VTRKN2FqQy05ZkE3NEFmY0xhSHU5RlI5Ny1YalNBR0tLRUl0Wk9KclhpRHlaYzdnSDkzVS1Ob3ZHZ01Tb3VWMGFtaHlreFBEbGdyMmJyYw?oc=5",
+    "published": "Tue, 22 Dec 2026 15:27:36 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "8ddad0fac8f55636f2aa0afdba9ef768",
+    "first_seen": "2026-12-23T13:06:31.386169+00:00"
+  },
+  "0c5d7206b5993e147282e8262e348e4f": {
+    "source": "Google News",
+    "title": "Two-vehicle crash at GB and Old Smithfield Road, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUNhRndHeUpMTjhBQUtkS2EwXzNCVW5KbUl0N1lXMjNta0ctYjZZeFktT19HbHU0SUhUUUZucFNGem02LXZ4dFJHUUQ3LWNoWXRZNk1ISEdBeXlud3A2blo3OGRHMHN0VU9VdGZBUi1pcTRxc3o3QktZRU5xOW9VZzBwRjhsS28tTUdJQkE2MlBkQXlQa3poZHI1OHZxdlpyWWpQY3o3emUwUHFsazIzYVBfVGhQSUFWeG",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUNhRndHeUpMTjhBQUtkS2EwXzNCVW5KbUl0N1lXMjNta0ctYjZZeFktT19HbHU0SUhUUUZucFNGem02LXZ4dFJHUUQ3LWNoWXRZNk1ISEdBeXlud3A2blo3OGRHMHN0VU9VdGZBUi1pcTRxc3o3QktZRU5xOW9VZzBwRjhsS28tTUdJQkE2MlBkQXlQa3poZHI1OHZxdlpyWWpQY3o3emUwUHFsazIzYVBfVGhQSUFWeGZTN1p6YlBHUEp2Wmc?oc=5",
+    "published": "Tue, 22 Dec 2026 15:27:31 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "0c5d7206b5993e147282e8262e348e4f",
+    "first_seen": "2026-12-23T13:06:31.386169+00:00"
   }
 }
