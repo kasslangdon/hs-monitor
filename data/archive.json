@@ -11360,5 +11360,41 @@
     "priority_reason": "",
     "hash": "89f02f02f0c012d9ef3494eb4ffc9c99",
     "first_seen": "2026-12-24T04:51:44.803128+00:00"
+  },
+  "2b019a78c92b19f692fa889d3f5a10d1": {
+    "source": "Google News",
+    "title": "Out and About This Weekend in Holly Springs (NC), Apex & Fuquay-Varina (3/27 through 3/29) - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmFzcTZad3h4ZWNhUEo0cUZkUFJQOFFKNWk0LUJaZkZSWUM1QW40UFM1bXl0VF9CalNyQWEtc1VVSEFpV2ZPTURMR1NIMU9iWXFyUmdOVHFwamE1a04wVHNRR3dweW5XNEM0MUxCOUJYaFZjLXJIamJRTjZfVnpMU0hn?oc=5\" target=\"_blank\">Out and About This Weekend in Holly Springs (NC), A",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmFzcTZad3h4ZWNhUEo0cUZkUFJQOFFKNWk0LUJaZkZSWUM1QW40UFM1bXl0VF9CalNyQWEtc1VVSEFpV2ZPTURMR1NIMU9iWXFyUmdOVHFwamE1a04wVHNRR3dweW5XNEM0MUxCOUJYaFZjLXJIamJRTjZfVnpMU0hn?oc=5",
+    "published": "Thu, 26 Mar 2026 07:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "2b019a78c92b19f692fa889d3f5a10d1",
+    "first_seen": "2026-12-24T22:31:23.075612+00:00"
+  },
+  "1632d1aec943fc3f6754240bbcd39f13": {
+    "source": "Google News",
+    "title": "18-year-old arrested after deadly shooting at Holly Springs apartment complex - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnFUMnZScFAzMnZiOHZnQTRwX3lPM0VhMXE2N2ZOYWNEMDdXOWdocl9ja1dpaERWWjJ0cHFYeXROSEVoUUNjdVFXc0NTazhRRTZJOFhwdTRJQVRRbGtsUktQOVdBSk1qaUxZQ25YcUpZc1ZZaGpwNWVJT2lpSDZ4WDcydTVZVFhPNHdHd2xtVU1tOUpGNjUtT0lIR1U5b0t2T1BYekRkUDhxSS1nMGtXVjdjZDRrNzNZdz",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnFUMnZScFAzMnZiOHZnQTRwX3lPM0VhMXE2N2ZOYWNEMDdXOWdocl9ja1dpaERWWjJ0cHFYeXROSEVoUUNjdVFXc0NTazhRRTZJOFhwdTRJQVRRbGtsUktQOVdBSk1qaUxZQ25YcUpZc1ZZaGpwNWVJT2lpSDZ4WDcydTVZVFhPNHdHd2xtVU1tOUpGNjUtT0lIR1U5b0t2T1BYekRkUDhxSS1nMGtXVjdjZDRrNzNZdzN6RXlkQQ?oc=5",
+    "published": "Wed, 23 Dec 2026 20:15:49 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "1632d1aec943fc3f6754240bbcd39f13",
+    "first_seen": "2026-12-24T22:31:23.075612+00:00"
+  },
+  "00aead7dec22aa3f74411854a4eba419": {
+    "source": "Town Council / Governance",
+    "title": "Larry Smith Appointed to Fill Vacant Seat on Fuquay-Varina (NC) Board of Commissioners - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBVNHl6WXVRSWNKMlpOS3RtTnBWYW9mOGRHajZ5bTFVSWRvZHZod3VjdXEwdk81ZExUYlV4cktFR211c2ZYU01kaEM3QTMwWnVRWFRObmdlRmxhaFFfU25QYzJPVzJQUmNibnJwdmFCTUpzQ1RhTHRIc2FiQ1RvUQ?oc=5\" target=\"_blank\">Larry Smith Appointed to Fill Vacant Seat on Fuquay-Varin",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVNHl6WXVRSWNKMlpOS3RtTnBWYW9mOGRHajZ5bTFVSWRvZHZod3VjdXEwdk81ZExUYlV4cktFR211c2ZYU01kaEM3QTMwWnVRWFRObmdlRmxhaFFfU25QYzJPVzJQUmNibnJwdmFCTUpzQ1RhTHRIc2FiQ1RvUQ?oc=5",
+    "published": "Wed, 21 Jan 2026 08:00:00 GMT",
+    "category": "Accountability",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "00aead7dec22aa3f74411854a4eba419",
+    "first_seen": "2026-12-24T22:31:23.075612+00:00"
   }
 }
