@@ -11348,5 +11348,17 @@
     "priority_reason": "",
     "hash": "3529f039dae789b8cd0d8878647d7505",
     "first_seen": "2026-12-23T22:36:27.824092+00:00"
+  },
+  "89f02f02f0c012d9ef3494eb4ffc9c99": {
+    "source": "Google News",
+    "title": "18-Year-Old Arrested in Fatal Shooting of Hickory Flat Man in Holly Springs - Tippah News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHh5V2Y2UE9tOTFLRzcycE5yRlE2cUI2ZHZOdUlyMzRDUUcxTEI5aERPdFVmbnV1SGpjQzVTazIxWkZsZzczTGswZWhpYlEzRHI2X2JzVEZhbGNLU29GOGdKWWJPa0l3ZDBrWjktLXdtZ19QdU45Z0c3VFVtVHhYdDEtZlZFR2dvbXRMcVJ6OG55RkpqQ2pZU0Uyak1ldGl2U01OdEVmUEZGQkNRMzVpWHZQc20wb2c?oc",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHh5V2Y2UE9tOTFLRzcycE5yRlE2cUI2ZHZOdUlyMzRDUUcxTEI5aERPdFVmbnV1SGpjQzVTazIxWkZsZzczTGswZWhpYlEzRHI2X2JzVEZhbGNLU29GOGdKWWJPa0l3ZDBrWjktLXdtZ19QdU45Z0c3VFVtVHhYdDEtZlZFR2dvbXRMcVJ6OG55RkpqQ2pZU0Uyak1ldGl2U01OdEVmUEZGQkNRMzVpWHZQc20wb2c?oc=5",
+    "published": "Wed, 23 Dec 2026 17:59:10 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "89f02f02f0c012d9ef3494eb4ffc9c99",
+    "first_seen": "2026-12-24T04:51:44.803128+00:00"
   }
 }
