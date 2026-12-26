@@ -11516,5 +11516,41 @@
     "priority_reason": "",
     "hash": "635eebb8973d955d86556210126849fc",
     "first_seen": "2026-12-25T22:30:42.753015+00:00"
+  },
+  "10216e0ae34f1418ed2bae67343360f4": {
+    "source": "Google News",
+    "title": "Minor crash involving pickup and SUV at GB Alford, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0d5MndQTXVnV09jMmYtd1dCeF9DaFZnRWZibG9zX1NwUEpxaVlucFZJNXJabTJ2NC02MDhZc3lFQ0FMR3RWXzlsLWZKeWhtMDFZWFJwYzVsQV9zTlJFY1FqaU1rYkl0T2luT2lBUmptUjNTUndMWXVmMjVVcVh5akFxbExxaU03RzduQkpGSEhFcUd5VGlRTXhldlBmMHBBd3I1ejJQbUE4UkJKS3RSS3BNdGs2eFlBaU",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0d5MndQTXVnV09jMmYtd1dCeF9DaFZnRWZibG9zX1NwUEpxaVlucFZJNXJabTJ2NC02MDhZc3lFQ0FMR3RWXzlsLWZKeWhtMDFZWFJwYzVsQV9zTlJFY1FqaU1rYkl0T2luT2lBUmptUjNTUndMWXVmMjVVcVh5akFxbExxaU03RzduQkpGSEhFcUd5VGlRTXhldlBmMHBBd3I1ejJQbUE4UkJKS3RSS3BNdGs2eFlBaUJuZzBrZTFHUQ?oc=5",
+    "published": "Wed, 23 Dec 2026 17:35:01 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "10216e0ae34f1418ed2bae67343360f4",
+    "first_seen": "2026-12-26T04:34:07.363445+00:00"
+  },
+  "4bdb39ae84fc109a0fd88f65b71507b4": {
+    "source": "Town Council / Governance",
+    "title": "Wake County (NC) School Board Moves Forward With Updated Technology and Internet Safety Rules - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBWM3hUbU90SWpJWlpMUU1VenBoSzlVWmd3Nng5bnhRSURlWVRmOVd6SzF1MHlCWEt1T3hoNWRXY0ZMWTQ0cExJZzQ5Vmd1UXBoNmpaOWhFNHVNSzFuVGRVaGZIdlpLMUc2eU5FOEktTEZua041Zk5CQmV3?oc=5\" target=\"_blank\">Wake County (NC) School Board Moves Forward With Updated Techno",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWM3hUbU90SWpJWlpMUU1VenBoSzlVWmd3Nng5bnhRSURlWVRmOVd6SzF1MHlCWEt1T3hoNWRXY0ZMWTQ0cExJZzQ5Vmd1UXBoNmpaOWhFNHVNSzFuVGRVaGZIdlpLMUc2eU5FOEktTEZua041Zk5CQmV3?oc=5",
+    "published": "Thu, 18 Dec 2025 08:00:00 GMT",
+    "category": "Accountability",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "4bdb39ae84fc109a0fd88f65b71507b4",
+    "first_seen": "2026-12-26T04:34:07.363445+00:00"
+  },
+  "d5d55408b93f8060cc42ca53bdaf94c7": {
+    "source": "Town Council / Governance",
+    "title": "Wake County (NC) Schools Propose $2.3 Billion Operating Budget as Costs Continue Rising - Holly Springs Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9EVE9xMGhxdElBYjAwd1lQQzBiWk5HTXlDZC00ME95bjhFei1vVE5oSzZqelQtbVJlMkpjR21oTFZtam4xZEo1U1NFTV9xejRpTXpEYmoxUG9EdjhCeTdXbjBpMjlWa0hTYjRyTFJEbFNSUjNuZTZna3hn?oc=5\" target=\"_blank\">Wake County (NC) Schools Propose $2.3 Billion Operating Budget ",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EVE9xMGhxdElBYjAwd1lQQzBiWk5HTXlDZC00ME95bjhFei1vVE5oSzZqelQtbVJlMkpjR21oTFZtam4xZEo1U1NFTV9xejRpTXpEYmoxUG9EdjhCeTdXbjBpMjlWa0hTYjRyTFJEbFNSUjNuZTZna3hn?oc=5",
+    "published": "Tue, 12 May 2026 07:00:00 GMT",
+    "category": "Accountability",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "d5d55408b93f8060cc42ca53bdaf94c7",
+    "first_seen": "2026-12-26T04:34:07.363445+00:00"
   }
 }
