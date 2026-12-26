@@ -11552,5 +11552,29 @@
     "priority_reason": "",
     "hash": "d5d55408b93f8060cc42ca53bdaf94c7",
     "first_seen": "2026-12-26T04:34:07.363445+00:00"
+  },
+  "f9ee55717b768e55616736bc7d718257": {
+    "source": "Google News",
+    "title": "Suspicious person reported in area with children, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxONjladDByZGVZajZLRkNNT1d3ZkdsUWVrVmRaY284dEtZVGxUeFV5alBMVXNIX2JjX1N3bm9jYUFlZDZhdnhSNWVNX05GQWxrdnI5TlJKYk40ZVNvZ2E3cF9NTHRmNm11WE1faGR1cTRudkRadzNnZ284VFVfVk1hRFJUQnhWSXR3NEpXNjFQTEtXWDdtc1JNM0djd2RTbnQ1WDBFZWpoTEFXdFZ3bDRvenRUdDROMTRkbl",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONjladDByZGVZajZLRkNNT1d3ZkdsUWVrVmRaY284dEtZVGxUeFV5alBMVXNIX2JjX1N3bm9jYUFlZDZhdnhSNWVNX05GQWxrdnI5TlJKYk40ZVNvZ2E3cF9NTHRmNm11WE1faGR1cTRudkRadzNnZ284VFVfVk1hRFJUQnhWSXR3NEpXNjFQTEtXWDdtc1JNM0djd2RTbnQ1WDBFZWpoTEFXdFZ3bDRvenRUdDROMTRkblNNaUZRd0kwNFdMOWdZ?oc=5",
+    "published": "Wed, 23 Dec 2026 23:37:01 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "f9ee55717b768e55616736bc7d718257",
+    "first_seen": "2026-12-26T12:26:31.702047+00:00"
+  },
+  "2bc92e2df2f720e18da291832a6ff68b": {
+    "source": "Google News",
+    "title": "Intoxicated driver reported near GB and Old Smithfield, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPR1pLQjNqX3Q5RFJyVFdGUWhPcFlGOEpoalVtMnVXa09jQkhZQzQwaWNJS0VHa0M0dW1nRjZINjZpU3M1ZGdCcER5VXZscDNsdExlV3ZLa0xrZTJvUU1JbnFRa0VsbDkwYVJKb2NhRjJObjdCblYwNTZRbUxiREhKWFdxZDVNd2FDOW9yVHMxZnVXbW13VW4yYmJfOGVPaHNNN1NFNzNzM2xqbFJCWXFSNjJ3OGVyVHh2OH",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR1pLQjNqX3Q5RFJyVFdGUWhPcFlGOEpoalVtMnVXa09jQkhZQzQwaWNJS0VHa0M0dW1nRjZINjZpU3M1ZGdCcER5VXZscDNsdExlV3ZLa0xrZTJvUU1JbnFRa0VsbDkwYVJKb2NhRjJObjdCblYwNTZRbUxiREhKWFdxZDVNd2FDOW9yVHMxZnVXbW13VW4yYmJfOGVPaHNNN1NFNzNzM2xqbFJCWXFSNjJ3OGVyVHh2OHJWY0VMVnpBTE92ZG1BRGZQRmdidk0?oc=5",
+    "published": "Wed, 23 Dec 2026 18:25:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "2bc92e2df2f720e18da291832a6ff68b",
+    "first_seen": "2026-12-26T12:26:31.702047+00:00"
   }
 }
