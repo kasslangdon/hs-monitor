@@ -11588,5 +11588,29 @@
     "priority_reason": "",
     "hash": "731b5bd8c5482fc836957bac155399c9",
     "first_seen": "2026-12-26T21:24:45.861182+00:00"
+  },
+  "bf79ba34103b922fb7373df7817da190": {
+    "source": "Google News",
+    "title": "Officer assisting driver of black Nissan Altima, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORHJMWVpPYUNoMV9NeVljejk2bGFlRmowS2lLRXNkRm9NVGNmSGY1bHVMOGIyTEVMV09QajI2cFhFOGtNT3pOeWVDT3FHSTk5bTBuVHRQeUpaeFljVUE5SkV2bWVucU5KZUtzQVA3RW5vTnNfZjktWE5zTGZtNFhuN0ZZWFRZTy12X1h5WE9xTzZ3UW5lMFRmR1l5RjI4aVJPQ2VQVE9hOGVYQ1NoQll4NkVtUkY0cV9hQ1",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORHJMWVpPYUNoMV9NeVljejk2bGFlRmowS2lLRXNkRm9NVGNmSGY1bHVMOGIyTEVMV09QajI2cFhFOGtNT3pOeWVDT3FHSTk5bTBuVHRQeUpaeFljVUE5SkV2bWVucU5KZUtzQVA3RW5vTnNfZjktWE5zTGZtNFhuN0ZZWFRZTy12X1h5WE9xTzZ3UW5lMFRmR1l5RjI4aVJPQ2VQVE9hOGVYQ1NoQll4NkVtUkY0cV9hQ1NkTUtaaw?oc=5",
+    "published": "Sun, 27 Dec 2026 03:35:27 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "bf79ba34103b922fb7373df7817da190",
+    "first_seen": "2026-12-28T04:44:06.220434+00:00"
+  },
+  "533736b4cd68514c6fea88008f685a99": {
+    "source": "Google News",
+    "title": "Minor crash involving truck and car in Holly Springs, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNeXRKYVJHNlNxTjJ2UVhEQjd0VjlnU0hFME9LcWZybHhvT3o5bDdfLXVGemZ0bVk2UUw5ZVJrdndvWk0tdGFORHFoT1NVbV9KTU1nMWlBd2xxVE9YcExnZF9IRDVudEN0ZzhrSTN4WlE3RGNXR3htVGFlc0JEaU04UjZGUE9OcEwxREI0SEsweUZZVnpVdzdoUEdqdVkyeUFQZ2tyeHVuWjFGeEI0U2VmdWozQXF0bGlLVX",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeXRKYVJHNlNxTjJ2UVhEQjd0VjlnU0hFME9LcWZybHhvT3o5bDdfLXVGemZ0bVk2UUw5ZVJrdndvWk0tdGFORHFoT1NVbV9KTU1nMWlBd2xxVE9YcExnZF9IRDVudEN0ZzhrSTN4WlE3RGNXR3htVGFlc0JEaU04UjZGUE9OcEwxREI0SEsweUZZVnpVdzdoUEdqdVkyeUFQZ2tyeHVuWjFGeEI0U2VmdWozQXF0bGlLVXoxNEY3N3lLcE5XOFE?oc=5",
+    "published": "Sun, 27 Dec 2026 01:21:46 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "533736b4cd68514c6fea88008f685a99",
+    "first_seen": "2026-12-28T04:44:06.220434+00:00"
   }
 }
