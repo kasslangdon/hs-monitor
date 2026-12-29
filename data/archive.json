@@ -11636,5 +11636,17 @@
     "priority_reason": "",
     "hash": "7ac008d9c88fa5bc8d14e922ced89eff",
     "first_seen": "2026-12-29T01:31:07.860633+00:00"
+  },
+  "91a57c28b2a3b1515bd583d49bf6673d": {
+    "source": "Google News",
+    "title": "Traffic signal malfunction on Avent Ferry Road, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1FFM2U2cURrdmtqQVA0R20yak9TSnF1dGxFZVpjYzZDTW9pQzY5WWhoQjFvQVZUMU5aeDUzTXdpS1ZDWjFaZ3BPR3JELVdycFdFUThwSkxfQUtfd2R0OG9PcVNEOGFrQzZfTTFMYlMxbkU2czBiaFgwaFZRR1M4d0JLTHRKRXNZWkl0ZEpDTkZqTTJzSkpXVm4yN0N6anhMQkxRXzFtaGlsVU84Y3JZb2tjMnIzRS03M0",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1FFM2U2cURrdmtqQVA0R20yak9TSnF1dGxFZVpjYzZDTW9pQzY5WWhoQjFvQVZUMU5aeDUzTXdpS1ZDWjFaZ3BPR3JELVdycFdFUThwSkxfQUtfd2R0OG9PcVNEOGFrQzZfTTFMYlMxbkU2czBiaFgwaFZRR1M4d0JLTHRKRXNZWkl0ZEpDTkZqTTJzSkpXVm4yN0N6anhMQkxRXzFtaGlsVU84Y3JZb2tjMnIzRS03M0FtVTZLbEFtVW93?oc=5",
+    "published": "Sat, 26 Dec 2026 00:59:54 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "91a57c28b2a3b1515bd583d49bf6673d",
+    "first_seen": "2026-12-29T14:34:10.071474+00:00"
   }
 }
