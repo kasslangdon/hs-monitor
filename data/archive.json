@@ -11612,5 +11612,29 @@
     "priority_reason": "",
     "hash": "533736b4cd68514c6fea88008f685a99",
     "first_seen": "2026-12-28T04:44:06.220434+00:00"
+  },
+  "1b00381d71f51c5a0a18d43796c3cd1a": {
+    "source": "Google News",
+    "title": "E-bike rider flees traffic stop in roadway, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOZzZxZG5yOVZzaXBHeDM5QW1CZzhDUW9MYTVjSjEySnpMd1g1S3pKbGtjYk95M3BBR3R5LVVUTEEtaVE1MVJ2cjFxMVA3Qk81V3lFVnBQc25iVExnaldzZ0lQWnVQdi04eHZ5R1RDSFN0RHhTQ1Vydl9VMElPdmdJeWNPTVE4S3lrQ1p4VzY0ZmtrQlFaTmV5Zm1jVzlSYXpobE5sdThLamx5eDBjSE11djM5WWlTeVN4ZX",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZzZxZG5yOVZzaXBHeDM5QW1CZzhDUW9MYTVjSjEySnpMd1g1S3pKbGtjYk95M3BBR3R5LVVUTEEtaVE1MVJ2cjFxMVA3Qk81V3lFVnBQc25iVExnaldzZ0lQWnVQdi04eHZ5R1RDSFN0RHhTQ1Vydl9VMElPdmdJeWNPTVE4S3lrQ1p4VzY0ZmtrQlFaTmV5Zm1jVzlSYXpobE5sdThLamx5eDBjSE11djM5WWlTeVN4ZXRtQVFwNA?oc=5",
+    "published": "Sun, 27 Dec 2026 22:03:19 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "1b00381d71f51c5a0a18d43796c3cd1a",
+    "first_seen": "2026-12-29T01:31:07.860633+00:00"
+  },
+  "7ac008d9c88fa5bc8d14e922ced89eff": {
+    "source": "Google News",
+    "title": "Traffic stop on SUV with revoked registration, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3duTTBmYmZQcGl5el9GS1RWY0hCYmxsWTNsWEd4NnVaVXNtQXg1YVlKbmlNUmJLVUsyd0p6MHZHX1lzUmh6VHE3aUJjMnBuZ1BqbnRyOVFEaTNhejBicVlheTBxVENqcU1aZU9IeHB1RjRZbVBlblRHRk44UmZKNWtqeXZFVmU4MzhrY3YtRE5nbTNMZFFtdm9oUUNEbmx6dXRCLXRiaHBORldjRFhMM21VcXhmbkVBNk",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3duTTBmYmZQcGl5el9GS1RWY0hCYmxsWTNsWEd4NnVaVXNtQXg1YVlKbmlNUmJLVUsyd0p6MHZHX1lzUmh6VHE3aUJjMnBuZ1BqbnRyOVFEaTNhejBicVlheTBxVENqcU1aZU9IeHB1RjRZbVBlblRHRk44UmZKNWtqeXZFVmU4MzhrY3YtRE5nbTNMZFFtdm9oUUNEbmx6dXRCLXRiaHBORldjRFhMM21VcXhmbkVBNk5pTg?oc=5",
+    "published": "Fri, 25 Dec 2026 03:06:06 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "7ac008d9c88fa5bc8d14e922ced89eff",
+    "first_seen": "2026-12-29T01:31:07.860633+00:00"
   }
 }
