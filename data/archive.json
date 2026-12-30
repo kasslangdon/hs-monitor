@@ -11695,5 +11695,29 @@
     "priority": true,
     "hash": "c0e375a3335c59ec4325fe880bd043bb",
     "first_seen": "2026-12-29T23:06:39.490999+00:00"
+  },
+  "15fe7f54d37d16e0090febe508c24c38": {
+    "source": "Google News",
+    "title": "Holly Springs man accused of kidnapping, child sex crimes appears in Wake County court - CBS 17",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSElFamhPdHFKbGNKSG5Hb04wd3Axbm1GQk81ZkhCOERaOUxHdlI4a0xFdWlicERqRjI2MTVBeG9RRUhzWlo1SVBwQ1NKNUwzM1Q2QTBubmJPWXFzbF9YendGeHF4MFRub3FCdEJYaXJEcHBLb2I1Q2d6V21uVUZERU5NTEpGNFBiWGRVNzlyU1dEWFAtVXZCTDVYbnpCbng3NlhQeURhbkd5YWJHODV5SVlJUTRrcjN1M3",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSElFamhPdHFKbGNKSG5Hb04wd3Axbm1GQk81ZkhCOERaOUxHdlI4a0xFdWlicERqRjI2MTVBeG9RRUhzWlo1SVBwQ1NKNUwzM1Q2QTBubmJPWXFzbF9YendGeHF4MFRub3FCdEJYaXJEcHBLb2I1Q2d6V21uVUZERU5NTEpGNFBiWGRVNzlyU1dEWFAtVXZCTDVYbnpCbng3NlhQeURhbkd5YWJHODV5SVlJUTRrcjN1M3dKQUJydWhFdlh2azZsOFBsWmM2N3pIa1FlYTY3VWM?oc=5",
+    "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "15fe7f54d37d16e0090febe508c24c38",
+    "first_seen": "2026-12-30T04:55:04.736724+00:00"
+  },
+  "935493fb3e5cdb25760aa6a6fec679f3": {
+    "source": "Google News",
+    "title": "Traffic stop for SUV with suspended registration, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXpfdXVoNHVoa3RzNS1lZUVpejJZVU9udk9sOE1Fb2RGSFV4VVl1N1RWTmFsd0VqU2kyMEIyU2syRzJlTnI3bndVRVI1WmNXT1ptczBZMGdkSFVjNWN6UVdlazhJQ3NUYmJqVGFFdVhtZEJHellYVmhac3JMLXRISjdGR2N3akZSMkltYUstVkNDbkMyNUJHWDRrSXYtbS1IZ2JfRDJZTjl2NjZtVDdvS1JQYVp6aTlZMn",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXpfdXVoNHVoa3RzNS1lZUVpejJZVU9udk9sOE1Fb2RGSFV4VVl1N1RWTmFsd0VqU2kyMEIyU2syRzJlTnI3bndVRVI1WmNXT1ptczBZMGdkSFVjNWN6UVdlazhJQ3NUYmJqVGFFdVhtZEJHellYVmhac3JMLXRISjdGR2N3akZSMkltYUstVkNDbkMyNUJHWDRrSXYtbS1IZ2JfRDJZTjl2NjZtVDdvS1JQYVp6aTlZMnR2QVhLTDU?oc=5",
+    "published": "Wed, 30 Dec 2026 00:32:30 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "935493fb3e5cdb25760aa6a6fec679f3",
+    "first_seen": "2026-12-30T04:55:04.736724+00:00"
   }
 }
