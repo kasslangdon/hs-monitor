@@ -11719,5 +11719,29 @@
     "priority_reason": "",
     "hash": "935493fb3e5cdb25760aa6a6fec679f3",
     "first_seen": "2026-12-30T04:55:04.736724+00:00"
+  },
+  "614d8cc885e151e1590964ab15984d3c": {
+    "source": "Google News",
+    "title": "Concerns over person near children on Kentworth Drive, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNRndnTENXQWZ3aEh6dWpFVWhEZHpnUWRkQ1F0TDVBSjZtZFNjdFllZmUwdlZxckVmZk8tMklYLXpjbElONjNKazBYZXIwcHc1Sm43Um9tUXhnTzg2dXlBWjZ1NjBDaUU0bTkzOVN2RW4tTjdDUFJWUWx2MUdMbHZqRFJVY05Zdm93NXdUWUZtMzZIRkpuNUxYbmhYS1IwWDlxYWZiVjR5bTRocU1GcVU1N0RpRlNSdFU4RX",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRndnTENXQWZ3aEh6dWpFVWhEZHpnUWRkQ1F0TDVBSjZtZFNjdFllZmUwdlZxckVmZk8tMklYLXpjbElONjNKazBYZXIwcHc1Sm43Um9tUXhnTzg2dXlBWjZ1NjBDaUU0bTkzOVN2RW4tTjdDUFJWUWx2MUdMbHZqRFJVY05Zdm93NXdUWUZtMzZIRkpuNUxYbmhYS1IwWDlxYWZiVjR5bTRocU1GcVU1N0RpRlNSdFU4RXEzdVFxWG1jSlgzdTZF?oc=5",
+    "published": "Wed, 30 Dec 2026 02:42:46 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "614d8cc885e151e1590964ab15984d3c",
+    "first_seen": "2026-12-30T13:41:35.284125+00:00"
+  },
+  "1c91f465e79e3def4412698ec93412cb": {
+    "source": "Google News",
+    "title": "Concerns about person near children on Kentworth Drive, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQb1pCZ2YxcDI2bTA5LXlISGhpdWdmWUJENF9VQW9yTTZyYlZiZjluRnczYjNNeUs1U1Z2Y2xQQXVGRHRTLTl4MlZtOUVLTlBkUUwyWVR0cGJ6alhRNFhWdGJfaGZRSERDNE0zR2J6R3VQNVpOOTVfa3ZGQThfNDlXVzBYOU5pNVZfcWZYTndPOW80RWdwWFZPWWh0LUswMUR1cVVHbjdodFF4eGdaaXV6N2NpcXB2VkxWak",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb1pCZ2YxcDI2bTA5LXlISGhpdWdmWUJENF9VQW9yTTZyYlZiZjluRnczYjNNeUs1U1Z2Y2xQQXVGRHRTLTl4MlZtOUVLTlBkUUwyWVR0cGJ6alhRNFhWdGJfaGZRSERDNE0zR2J6R3VQNVpOOTVfa3ZGQThfNDlXVzBYOU5pNVZfcWZYTndPOW80RWdwWFZPWWh0LUswMUR1cVVHbjdodFF4eGdaaXV6N2NpcXB2VkxWakdEcnJGbENYRVJCc3Q0N1hsWFZPYVk?oc=5",
+    "published": "Wed, 30 Dec 2026 02:46:06 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "1c91f465e79e3def4412698ec93412cb",
+    "first_seen": "2026-12-30T13:41:35.284125+00:00"
   }
 }
