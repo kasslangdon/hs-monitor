@@ -11870,5 +11870,29 @@
     "priority_reason": "",
     "hash": "e129dae0df6c8fd4c3673a8a7e140338",
     "first_seen": "2027-01-01T23:17:39.306717+00:00"
+  },
+  "48853c039f5472f3907fa4a05d44501a": {
+    "source": "Google News",
+    "title": "Three-vehicle crash with woman reporting neck pain, Holly Springs NC - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcUNWMEc0Wm5UTFRCaExQZkFQcFNzM2FJYmthZkFpTTBVOVR6dFc4ZTctSHpsODdwUkRqUTNDLXdIWi1nNjNJNE1NNk40WHdyeENxcTZldm8wVk1iTkpqYm1Nem1Ub1p1VHU2MGozWGxHS1lSQXRXR1RJUk1peWFVMGljSzV0UjlmdmNFVTRTNWgwRXFnNmtzM3hjakItUGU5QVFIVUhMWEJIdHJSSWRMYnNVWUV4clBnSl",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcUNWMEc0Wm5UTFRCaExQZkFQcFNzM2FJYmthZkFpTTBVOVR6dFc4ZTctSHpsODdwUkRqUTNDLXdIWi1nNjNJNE1NNk40WHdyeENxcTZldm8wVk1iTkpqYm1Nem1Ub1p1VHU2MGozWGxHS1lSQXRXR1RJUk1peWFVMGljSzV0UjlmdmNFVTRTNWgwRXFnNmtzM3hjakItUGU5QVFIVUhMWEJIdHJSSWRMYnNVWUV4clBnSl9BU2NkbGNBbDg?oc=5",
+    "published": "Fri, 01 Jan 2027 00:17:46 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "48853c039f5472f3907fa4a05d44501a",
+    "first_seen": "2027-01-02T04:49:49.354790+00:00"
+  },
+  "5e8753391b0ccc68a772d93c765a3347": {
+    "source": "Google News",
+    "title": "Holly Springs police seek person in investigation of threatening note left at mosque - Darkhorse Press",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPTmU3bUYtTkR3UUVGOGJxNkd4UGxDdnRzTTAwV0l2MnBVelAtTjBab2hmU3JiQmhrZHhENnZPWHZFYUk3ZWQ0QkJ6R3VFSEtoZGl2dnItaHNSQk1Yck5lYTNzbW9qWGU0VXZRa0t3LWhUUEl4UURrT0xndG5DZm14T1NSSUhKWGN1NlFrLUtabjc3eWlIQUIzQmdXbnNvYTd6OGRuUHZub1FSOGhtR1pneDJyenlrd1RMeX",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTmU3bUYtTkR3UUVGOGJxNkd4UGxDdnRzTTAwV0l2MnBVelAtTjBab2hmU3JiQmhrZHhENnZPWHZFYUk3ZWQ0QkJ6R3VFSEtoZGl2dnItaHNSQk1Yck5lYTNzbW9qWGU0VXZRa0t3LWhUUEl4UURrT0xndG5DZm14T1NSSUhKWGN1NlFrLUtabjc3eWlIQUIzQmdXbnNvYTd6OGRuUHZub1FSOGhtR1pneDJyenlrd1RMeXo1dzh3Q0Q0a3NCZW9uQVRaQQ?oc=5",
+    "published": "Thu, 31 Dec 2026 16:02:49 GMT",
+    "category": "News",
+    "priority": false,
+    "priority_reason": "",
+    "hash": "5e8753391b0ccc68a772d93c765a3347",
+    "first_seen": "2027-01-02T04:49:49.354790+00:00"
   }
 }
